@@ -1,4 +1,4 @@
-# GRH de Dirichlet y b�squeda de no residuos cuadr�ticos
+# GRH de Dirichlet y busqueda de no residuos cuadraticos
 
 Informe del experimento piloto, 27 de noviembre de 2026.
 
